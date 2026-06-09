@@ -1,0 +1,8 @@
+Day 2 - 21/4
+Added in body shape determiner
+
+Day 1 - 15/4/26
+Created file and added in the size suggester with sizes XS-XXXL
+Program successfully determines a persons size based on input. 
+Next, using the measurements given, program must tell you what body shape you are.
+Will need to add shoulder to shoulder measurement.
